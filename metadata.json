@@ -1,0 +1,6 @@
+{
+  "name": "Verdant Hope — NGO Donation Management System",
+  "description": "Modern NGO Donation Management System featuring donor portals, campaign tracking, simulated donation checkout, official tax receipts, and administrative analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
