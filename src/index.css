@@ -54,3 +54,15 @@
     display: none !important;
   }
 }
+
+/* Accessibility improvement: Keyboard focus indicators */
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 3px solid #16a34a;
+  outline-offset: 3px;
+  border-radius: 4px;
+}
